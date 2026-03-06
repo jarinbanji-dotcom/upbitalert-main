@@ -1,0 +1,7 @@
+telethon>=1.42.0
+python-telegram-bot>=20.0
+pytz>=2023.3
+aiohttp>=3.8.0
+requests
+pybit
+
